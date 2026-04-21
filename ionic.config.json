@@ -1,0 +1,7 @@
+{
+  "name": "CVEmilyGaleas",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
