@@ -1,0 +1,16 @@
+/* Sobrescribir el estilo solo para el título dentro del menú */
+ion-menu ion-title {
+  white-space: normal !important; /* Permite que el texto se envuelva */
+  overflow: visible !important;   /* Evita que se oculte lo que sobra */
+  text-overflow: clip !important; /* Quita los puntos suspensivos */
+  padding-left: 0%;
+}
+
+ion-item {
+    --padding-start: 10px;
+    --inner-padding-end: 10px;
+}
+
+ion-chip{
+    margin: 5px ;
+}

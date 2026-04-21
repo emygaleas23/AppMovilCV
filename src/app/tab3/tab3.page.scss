@@ -1,0 +1,42 @@
+/* Header de cards */
+ion-card-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.2rem;
+}
+
+ion-card-subtitle {
+  color: #b0b0b0;
+}
+
+/* Iconos */
+ion-icon {
+  font-size: 1.4rem;
+  color: #4fc3f7;
+}
+
+/* Lista */
+ion-list {
+  background: transparent;
+}
+
+/* Items */
+ion-item {
+  --background: transparent;
+  --color: #ffffff;
+  --border-color: #2c2c2c;
+  border-radius: 10px;
+  margin-bottom: 8px;
+}
+
+/* Labels */
+ion-label {
+  font-size: 0.95rem;
+}
+
+/* Espaciado del contenido */
+ion-card-content {
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
